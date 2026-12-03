@@ -65,7 +65,7 @@ The code release is **coming soon...** after the peer-review decision.
 
 
 ## Reference
-<div class="citation"><div class="figure-top"><button id="copy-citation" class="copy-button">Copy citation</button></div><pre id="bibtex">@article{nanbo2026history,
+<div class="citation"><div class="figure-top"></div><pre id="bibtex">@article{nanbo2026history,
   title={History Replays Itself: Unleashing Long-Context Capability in Linear Attention},
   author={Nanbo, Li and Laakom, Firas and Zhang, Yilan and Pi{\k{e}}kos, Piotr and Chen, Yimeng and Wang, Liangyu and Xu, Yifan and Ostaszewski, Mateusz and Guo, Dandan and Wang, Wenyi and others},
   journal={arXiv preprint arXiv:2610.15715},
