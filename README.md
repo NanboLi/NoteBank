@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://nanboli.github.io/notebank-page/">
-  <img src="./assets/notebank-wordmark.svg" alt="NoteBank" width="420">
+  <img src="./assets/notebank-wordmark.svg" alt="NoteBank" width="360">
 </a>
 
 <p>
