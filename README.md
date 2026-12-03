@@ -19,6 +19,11 @@
 </div>
 
 
+**Does a fixed-size recurrent state mean a short memory?** With **NoteBank**, a (hybrid-) linear attention models can handle million-token context efficiently. *No further training needed, just plug-and-play!*
+
+
+---  
+
 <p align="center">
   <img src="./assets/NoteBank_headline.png" alt="Retrieval at 16 million tokens. On six RULER retrieval tasks, NoteBank raises the mean score of Gated DeltaNet 1.3B from 1.4 to 69.0 out of 100 without additional training." width="88%">
 </p>
