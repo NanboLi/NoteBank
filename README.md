@@ -1,6 +1,8 @@
 <div align="center">
 
-# 📚 NoteBank
+<a href="https://nanboli.github.io/notebank-page/">
+  <img src="./assets/notebank-wordmark.svg" alt="NoteBank" width="420">
+</a>
 
 <p>
   <a href="https://nanboli.github.io/notebank-page/">
@@ -16,11 +18,44 @@
 
 </div>
 
-**Does a fixed-size recurrent state mean a short memory?** With **NoteBank**, a (hybrid-) linear attention models can handle million-token context efficiently. **No further training needed, just plug-and-play!**
-
 
 <p align="center">
   <img src="./assets/NoteBank_headline.png" alt="Retrieval at 16 million tokens. On six RULER retrieval tasks, NoteBank raises the mean score of Gated DeltaNet 1.3B from 1.4 to 69.0 out of 100 without additional training." width="88%">
+</p>
+
+## 📈 NoteBank + Qwen3.5-9B
+
+<p align="center">
+  <strong>Stronger long-context QA performance, without changing the model weights.</strong>
+</p>
+
+<table align="center">
+  <thead>
+    <tr>
+      <th>Benchmark</th>
+      <th>Plain</th>
+      <th>+ NoteBank</th>
+      <th>Gain</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>LongBench v2</strong></td>
+      <td>46.1</td>
+      <td><strong>49.3</strong></td>
+      <td><strong>+3.2 pp</strong></td>
+    </tr>
+    <tr>
+      <td><strong>MemoryAgentBench</strong></td>
+      <td>55.7</td>
+      <td><strong>56.8</strong></td>
+      <td><strong>+1.1 pp</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+<p align="center">
+  <sub>Scores (%) · Qwen3.5-9B · LongBench v2 · MemoryAgentBench </sub>
 </p>
 
 
